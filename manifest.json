@@ -1,16 +1,16 @@
 {
-  "name": "D&D Beyond Players",
-  "version": "1.5.0",
+  "name": "D&D Beyond Characters",
+  "version": "1.5.1",
   "manifest_version": 1,
   "author": "ThomBsn",
   "description": "Pose un perso D&D Beyond sur la carte à partir de son lien : avatar, PV, CA, passifs et sauvegardes, avec synchro des PV.",
-  "icon": "/ddb-owlbear/icon.svg",
+  "icon": "/owlbear-ddb-characters/icon.svg",
   "action": {
     "title": "D&D Beyond",
-    "icon": "/ddb-owlbear/icon.svg",
-    "popover": "/ddb-owlbear/index.html",
+    "icon": "/owlbear-ddb-characters/icon.svg",
+    "popover": "/owlbear-ddb-characters/index.html",
     "width": 380,
     "height": 600
   },
-  "background_url": "/ddb-owlbear/background.html"
+  "background_url": "/owlbear-ddb-characters/background.html"
 }

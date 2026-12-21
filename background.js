@@ -6,7 +6,7 @@ const tokenLayer = { key: "layer", value: "CHARACTER" };
 const mountLayer = { key: "layer", value: "MOUNT" };
 
 // Adresses absolues calculées depuis ce fichier : un chemin « /icon.svg » viserait la racine du domaine
-// et casserait si l'extension est hébergée dans un sous-dossier (GitHub Pages : pseudo.github.io/ddb-owlbear/).
+// et casserait si l'extension est hébergée dans un sous-dossier (GitHub Pages : pseudo.github.io/owlbear-ddb-characters/).
 const here = (path) => new URL(path, import.meta.url).href;
 const ICON = here("./icon.svg");
 
@@ -68,7 +68,7 @@ OBR.onReady(async () => {
           await linkItems(ids, c);
           OBR.notification.show(`Jeton lié automatiquement à ${c.name}`, "SUCCESS");
         } catch (e) {
-          console.error("[D&D Beyond Players] liaison auto :", e);
+          console.error("[D&D Beyond Characters] liaison auto :", e);
         }
       }
     }).catch(() => {});

@@ -1,4 +1,4 @@
-# D&D Beyond Players (extension Owlbear Rodeo)
+# D&D Beyond Characters (extension Owlbear Rodeo)
 
 Colle le lien D&D Beyond d'un perso : son jeton apparaît sur la carte Owlbear avec son avatar et ses stats (PV, CA, initiative, vitesse, caractéristiques, sauvegardes, passifs, DD des sorts, états). Les PV se mettent à jour tout seuls quand le joueur les change sur D&D Beyond.
 
@@ -38,19 +38,19 @@ Owlbear charge une extension depuis une adresse web : il faut héberger ce dossi
 
 ### 1. Héberger sur GitHub Pages
 
-1. Sur github.com : **New repository** → nom `ddb-owlbear` → *Public* → *Create*.
-   ⚠️ Owlbear lit les chemins de `manifest.json` à partir de la **racine du domaine**. Ils commencent donc par `/ddb-owlbear/`. Si tu choisis un autre nom de dépôt, remplace `ddb-owlbear` par ce nom dans les 4 chemins de `manifest.json`.
+1. Sur github.com : **New repository** → nom `owlbear-ddb-characters` → *Public* → *Create*.
+   ⚠️ Owlbear lit les chemins de `manifest.json` à partir de la **racine du domaine**. Ils commencent donc par `/owlbear-ddb-characters/`. Si tu choisis un autre nom de dépôt, remplace `owlbear-ddb-characters` par ce nom dans les 4 chemins de `manifest.json`.
 2. **Add file → Upload files** : glisse **tous les fichiers de ce dossier** → *Commit*.
    (`worker.js` ne sert pas ici, mais il ne gêne pas.)
 3. **Settings → Pages** → *Source : Deploy from a branch* → branche `main`, dossier `/ (root)` → *Save*.
 4. Attends 1 à 2 minutes. Vérifie que cette adresse affiche bien du JSON :
-   `https://TON-PSEUDO.github.io/ddb-owlbear/manifest.json`
+   `https://TON-PSEUDO.github.io/owlbear-ddb-characters/manifest.json`
 
 ### 2. L'ajouter dans Owlbear
 
 1. Sur owlbear.rodeo : **profil → Extensions → +**.
 2. Colle l'adresse du `manifest.json` → *Add*.
-3. Dans ta room : menu des extensions → active **D&D Beyond Players**.
+3. Dans ta room : menu des extensions → active **D&D Beyond Characters**.
 
 ### 3. Le proxy (probablement nécessaire)
 

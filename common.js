@@ -2,6 +2,7 @@ import OBR, { buildImage, buildImageUpload } from "https://cdn.jsdelivr.net/npm/
 import { computeCharacter, fetchCharacterJson } from "./ddb.js";
 
 export { OBR };
+// Ancien nom du dépôt, gardé tel quel : jetons, réglages et attachments déjà posés sont enregistrés sous cette clé.
 export const ID = "fr.ddb-owlbear";
 export const META = `${ID}/character`;
 export const SETTINGS = `${ID}/settings`;
@@ -178,7 +179,7 @@ export async function addTokenToScene(c) {
     try {
       await saveToLibrary(c, url, cells);
     } catch (e) {
-      console.error("[D&D Beyond Players] bibliothèque :", e);
+      console.error("[D&D Beyond Characters] bibliothèque :", e);
       libraryError = describeError(e);
     }
   }
@@ -256,7 +257,7 @@ export async function applyToItems(itemIds, c) {
   try {
     return await syncConditionMarkers(itemIds, c);
   } catch (e) {
-    console.error("[D&D Beyond Players] états :", e);
+    console.error("[D&D Beyond Characters] états :", e);
     return [`${c.name} : impossible de poser les états (${e?.message || e}).`];
   }
 }
