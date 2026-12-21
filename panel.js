@@ -4,7 +4,7 @@ import { parseCharacterId } from "./ddb.js";
 import { applyTheme } from "./theme.js";
 
 // À changer à chaque mise en ligne : permet de voir en bas du panneau si le navigateur a pris le nouveau code
-const BUILD = "2026-12-21a";
+const BUILD = "2026-12-21b";
 const $ = (id) => document.getElementById(id);
 const msg = (text, kind = "") => { $("msg").textContent = text; $("msg").className = `msg ${kind}`; };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);

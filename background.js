@@ -2,7 +2,9 @@ import { OBR, ID, META, ROSTER, refreshAll, getSettings, getDdbItems, loadCharac
 
 const linked = { key: ["metadata", META], value: undefined, operator: "!=" };
 const notLinked = { key: ["metadata", META], value: undefined };
-const tokenLayer = { key: "layer", value: "CHARACTER" };
+// Owlbear enchaîne les filtres avec « ET » par défaut (coordinator "&&") : sans "||" explicite,
+// « calque CHARACTER puis calque MOUNT » exigerait les deux à la fois, et le menu n'apparaîtrait jamais.
+const tokenLayer = { key: "layer", value: "CHARACTER", coordinator: "||" };
 const mountLayer = { key: "layer", value: "MOUNT" };
 
 // Adresses absolues calculées depuis ce fichier : un chemin « /icon.svg » viserait la racine du domaine

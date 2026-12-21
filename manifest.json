@@ -1,6 +1,6 @@
 {
   "name": "D&D Beyond Characters",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "manifest_version": 1,
   "author": "ThomBsn",
   "description": "Pose un perso D&D Beyond sur la carte à partir de son lien : avatar, PV, CA, passifs et sauvegardes, avec synchro des PV.",
